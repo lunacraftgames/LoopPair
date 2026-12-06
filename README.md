@@ -1,5 +1,7 @@
 # LoopPair
 
+**English** · [简体中文](docs/readme/zh-hans.md) · [繁體中文](docs/readme/zh-hant.md) · [日本語](docs/readme/ja.md) · [한국어](docs/readme/ko.md) · [Tiếng Việt](docs/readme/vi.md) · [Русский](docs/readme/ru.md) · [Español](docs/readme/es.md) · [Français](docs/readme/fr.md) · [Deutsch](docs/readme/de.md) · [Português](docs/readme/pt.md)
+
 LoopPair is a Windows app for listening to PC audio on a phone and playing phone audio through PC speakers.
 
 **Official website:** [looppair.com](https://looppair.com/)
